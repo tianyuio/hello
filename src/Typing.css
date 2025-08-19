@@ -1,0 +1,11 @@
+.typing-container {
+  font-family: 'Courier New', monospace;
+  font-size: 1.5rem;
+  min-height: 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+body {
+  background-color: #1a1a1a;
+}
